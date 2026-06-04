@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+
+# IDE/local machine state
+.vscode/
+.DS_Store
+
+# Paper source kept local
+tmlr.tex
+
+# Experiment outputs and TensorBoard logs
+outputs/
+outputs_*/
+logs/
+logs_*/
+runs/
+ablation_figures/
+
+# Model checkpoints and large generated artifacts
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+
+# One-off generated plot exports from plots.py
+*_client_selection.pdf
+*_aggregation_combined.pdf
